@@ -66,4 +66,4 @@ terraform apply
 
 ---
 
-If you want, I can also generate the **main.tf**, **variables.tf**, and **outputs.tf** files so your repo is fully ready.
+
